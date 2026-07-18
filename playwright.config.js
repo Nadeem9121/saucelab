@@ -12,6 +12,7 @@ dotenv.config({
 
 export default defineConfig({
   globalSetup: "./global.setup.js",
+  workers: process.env.CI ? 1 : undefined,
   globalTeardown: "./global.teardown.js",
   testDir: "./tests",
   timeout: 30 * 1000,
@@ -26,6 +27,7 @@ export default defineConfig({
   reporter: [
     ["list"],
     ["html"],
+    ["github"],
     [
       "allure-playwright",
       {
