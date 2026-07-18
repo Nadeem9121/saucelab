@@ -10,7 +10,7 @@ async function globalSetup() {
   fs.mkdirSync("auth", { recursive: true });
 
   const browser = await chromium.launch({
-    headless: false,
+    headless: true,
   });
 
   const page = await browser.newPage();
