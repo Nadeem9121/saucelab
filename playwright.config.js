@@ -41,7 +41,7 @@ export default defineConfig({
   use: {
     baseURL: process.env.BASE_URL,
     storageState: "auth/user.json",
-    headless: false,
+    headless: true,
     viewport: {
       width: 1920,
       height: 1080,
